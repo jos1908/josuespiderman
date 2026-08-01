@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cartas 💌</title>
+
+  <style>
+    body {
+      background: #0f0f0f;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    .gif {
+      cursor: pointer;
+      margin: 20px;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .gif:hover {
+      transform: scale(1.15);
+    }
+
+    .carta {
+      width: 60%;
+      margin: 20px auto;
+      padding: 20px;
+      background: #1e1e1e;
+      border-radius: 10px;
+      opacity: 0;
+      transform: scale(0.8);
+      transition: all 0.5s ease;
+      min-height: 120px;
+      text-align: left;
+    }
+
+    .carta.activa {
+      opacity: 1;
+      transform: scale(1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1> APLASTA UN MINI SPIDER</h1>
+
+  <!-- GIFS -->
+  <img src="gif1.gif" width="180" class="gif" onclick="reproducir1()">
+  <img src="gif2.gif" width="180" class="gif" onclick="toggleGif2()">
+  <img src="gif3.gif" width="180" class="gif" onclick="toggleGif3()">
+
+  <!-- AUDIOS -->
+  <audio id="audio1" src="audio1.mp3"></audio>
+  <audio id="audio2" src="audio2.mp3"></audio>
+  <audio id="audio3" src="audio3.mp3"></audio>
+
+  <!-- CARTAS -->
+  <div id="carta2" class="carta"></div>
+  <div id="carta3" class="carta"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
